@@ -43,3 +43,6 @@ This endpoint will returns numbers from 1-31;
 ##### `const response = await axios.get(`https://birthday-fy36.onrender.com/api/v1/years?min=${min}`)`
 ##### `return response.data`
 ##### `}`
+
+# Summary
+_This birthday API allows you to easy access to years from 1900-2023, 12 months in a year with both index and abbreviation and days from 1-31._
