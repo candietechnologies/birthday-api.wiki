@@ -37,6 +37,7 @@ NOTE: this endpoint takes no query
 This endpoint will returns numbers from 1-31;
 
 # Examples
+##### `npm install axios`
 `import axios from axios`
 
 ##### `async function fetchYears(min){`
